@@ -1,0 +1,30 @@
+\documentclass[10pt]{article}  % tamaño estándar
+
+% Configuración del documento
+\input{Settings}
+
+\begin{document}
+
+% Encabezado
+\input{Encabezado}
+
+% Resumen
+\input{Resumen}
+
+% Inicio de las dos columnas
+\begin{multicols}{2}
+
+% Secciones del reporte
+\input{1_Hipotesis}
+\input{2_Introducción}
+\input{3_Marco_teórico}
+\input{4_Metodología}
+\input{5_Resultados}
+\input{6_Conclusiones}
+\input{7_Bibliografía_Referencias}
+\input{Apéndice}
+
+% Cerrar multicols
+\end{multicols}
+
+\end{document}

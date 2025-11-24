@@ -1,0 +1,98 @@
+% Resultados
+\section{Resultados Generales}
+
+% Ejemplo de como refenciar una tabla o figura en el texto explicativo del reporte. 
+
+% Esta tabla es generada manualmente, sin embargo, \begin{table*}[t] hace que la tabla quede centrada en la hoja, sin importar las doble columnas (usar en caso que la tabla sea muy extensa). 
+
+% \begin{table*}[t]
+%     \centering
+%     \begin{tabular}{|c|c|c|}
+%         \hline
+%         \textbf{Variable} & \textbf{Valor 1} & \textbf{Valor 2} \\ \hline
+%         A                 & 10               & 20               \\ \hline
+%         B                 & 15               & 25               \\ \hline
+%         C                 & 20               & 30               \\ \hline
+%     \end{tabular}
+%     \caption{Resultados experimentales.}
+%     \label{tab:resultados}
+% \end{table*}
+% -------------------------------------------
+
+\begin{table}[h!]
+\centering
+\caption{Datos experimentales de temperatura del agua en función del tiempo}
+\begin{tabular}{|c|c|}
+\hline
+\textbf{Tiempo (min)} & \textbf{Temperatura (°C)} \\ \hline
+0  & 84.0 \\ \hline
+3  & 76.0 \\ \hline
+6  & 70.0 \\ \hline
+9  & 66.0 \\ \hline
+12 & 63.0 \\ \hline
+15 & 59.0 \\ \hline
+18 & 56.0 \\ \hline
+21 & 54.0 \\ \hline
+24 & 52.0 \\ \hline
+27 & 50.0 \\ \hline
+30 & 49.0 \\ \hline
+33 & 47.0 \\ \hline
+36 & 45.0 \\ \hline
+39 & 44.0 \\ \hline
+42 & 43.0 \\ \hline
+45 & 42.0 \\ \hline
+48 & 41.0 \\ \hline
+51 & 40.0 \\ \hline
+54 & 39.0 \\ \hline
+57 & 38.5 \\ \hline
+60 & 38.0 \\ \hline
+63 & 37.0 \\ \hline
+\end{tabular}
+\end{table}
+
+\begin{table}[h!]
+\centering
+\caption{Resultados calculados de la diferencia de temperatura y su logaritmo natural}
+\begin{tabular}{|c|c|c|}
+\hline
+\textbf{Tiempo (min)} & \textbf{$\Delta T = T - T_a$ (°C)} & \textbf{$\ln(\Delta T)$} \\ \hline
+0  & 47.0 & 3.85 \\ \hline
+3  & 39.0 & 3.66 \\ \hline
+6  & 33.0 & 3.50 \\ \hline
+9  & 29.0 & 3.37 \\ \hline
+12 & 26.0 & 3.26 \\ \hline
+15 & 22.0 & 3.09 \\ \hline
+18 & 19.0 & 2.94 \\ \hline
+21 & 17.0 & 2.83 \\ \hline
+24 & 15.0 & 2.71 \\ \hline
+27 & 13.0 & 2.56 \\ \hline
+30 & 12.0 & 2.48 \\ \hline
+33 & 10.0 & 2.30 \\ \hline
+36 & 8.0  & 2.08 \\ \hline
+39 & 7.0  & 1.95 \\ \hline
+42 & 6.0  & 1.79 \\ \hline
+45 & 5.0  & 1.61 \\ \hline
+48 & 4.0  & 1.38 \\ \hline
+51 & 3.0  & 1.09 \\ \hline
+54 & 2.0  & 0.69 \\ \hline
+57 & 1.5  & 0.40 \\ \hline
+60 & 1.0  & 0.00 \\ \hline
+63 & 0.0  & ---  \\ \hline
+\end{tabular}
+\end{table}
+
+\subsection{Relación Experimental}
+A partir del análisis de datos mediante el método de mínimos cuadrados, se obtuvo la siguiente
+ecuación lineal para el ajuste de la Ley de Enfriamiento de Newton.
+\\
+Donde la pendiente del ajuste corresponde a \(-K.\)
+Al susituir los valores en la relación experimental se obtuvo:
+\[k= 0.0578 m^{-1} por minuto \]
+De modo que la relación experimental que describe el proceso de enfriamiento es:
+\[T(t) = T_a + ( T_0 - T_a)e^{-0.0578t}\]
+
+El valor obtenido \[k= 0.0578 m^{-1} por minuto \] representa la constante de enfriamiento del 
+sistema, indicando la rapidez con la que el agua intercambia calor con el entorno.
+El valor de k nos indica que el enfriamiento fue progresivo y que concuerda con las condiciones del experiemento
+(agua a alta temperatura expuesta al aire ambiente)
+

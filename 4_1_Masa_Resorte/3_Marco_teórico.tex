@@ -1,0 +1,134 @@
+\section{Marco Teórico}
+\subsection{Ley de Enfriamientode Newton}
+La \textbf{Ley de Enfriamiento de Newton} explica cómo un cuerpo caliente pierde calor cuando está
+rodeado por un ambiente más frío.
+\\
+Está ley plantea que la rapidez con la que cambia la temperatura de un cuerpo es directamente
+ proporcional a la diferencia entre la temperatura del cuerpo y el medio ambiente.
+Esto se expresa matématicamente como:
+\begin{equation}
+    \frac{dT}{dt}= -k(T-T_a)
+\end{equation}
+donde:
+\begin{itemize}
+    \item \(T:\)es la temperatura del cuerpo en el tiempo.
+    \item \(T_a :\)es la temperatura ambiente.
+    \item \(k :\) es la constante de enfriamiento (característica del mateiral y sus condiciones).
+    \item El signo negativo indica que la temperatura del cuerpo disminuye con el tiempo.
+    \item \(\frac{dT}{dt}:\) representa la tasa de cambio de la temperatura con respecto al tiempo
+\end{itemize}
+La ecuación indica que el cuerpo se enfría más rápidamente cuando la diferencia \((T-T_a)\) es grande, y más 
+lentamente conforme se aproxima a la temperatura ambiente.
+
+\subsection{Deducción Matemática}
+\[\frac{d(\Delta T)}{dt}= -k \Delta T\]
+\[\frac{dT}{T-T_a} = -k dt\]
+\[\int_{T_i}^{T} \frac{dT}{T-T_a}  = -k \int_{0}^{t}   \,dt \]
+\[ln|T-T_a| = -kt + ln|T_i - T_a|\]
+Despejando la temperaturaen función del tiempo:
+\begin{equation}
+    T = T_a + (T_i - T_a)e^{-kt}
+\end{equation}
+Está expresión muestra que el enfriamiento sigue una curva exponencial decreciente, donde \(T_i\) es la temperatura inicialdel cuerpo en 
+\(t= 0\)
+
+\subsection{Linealización del Modelo}
+Para facilitar el análisis experimental, se define la diferencia de temperatura como:
+\[\Delta T = T - T_a\]
+Por tanto, la ecuación se reescribe como:
+\[\Delta T = \Delta T_i e^{-kt}\]
+Aplicando logaritmo natural a ambos lados:
+\[ln(\Delta T )= -kt + ln(\Delta T_i)\]
+Está última forma corresponde a una ecuación del tipo:
+\[y = mx + b\]
+donde:
+\begin{itemize}
+    \item \(y= ln (\Delta T) \)
+    \item \(x= t\)
+    \item \(m= -k\) (pendiente de la recta).
+    \item \(b= ln( \Delta T_i)\) intersección con el eje $y$.
+\end{itemize}
+De está manera, al gráficar \(ln(\Delta T)\) en función del tiempo t, se obtiene una linea recta cuya 
+pendiente negativa permite calcular experiemntalmente el valor de la constante k, que describe la 
+rapidez de enfriamiento.
+
+
+
+
+%\subsection{Presión y Principio de Pascal}
+%La \textbf{presión} se define como:
+%\begin{equation}
+%    P = \frac{F}{A}
+%El \textbf{principio de Pascal} establece que cualquier variación de presión aplicada a un fluido en reposo se trasmite integramente 
+%en todas direcciones del mismo con igual intensidad y las paredes del recipiente.
+
+%En un \textbf{tubo en 'U' o  manométrico}, al aplicar una presión adicional sobre uno de los brazos con un sistema con un manguera
+%(por ejemplo, al agregar masa sobre el émbolo conectado), se genera una diferencia de alturas en el nivel del liquído. Esto significa 
+%que puede desplazarse de un lado a otro cuando se aplican presiones diferentes en sus extremos.Si los extremos A, B y C están
+%a la misma altura , las presiones deben ser iguales:
+%\[P_A = P_C\]
+
+%Si su extremo (A) esta expuesto a la presión atmosférica \(P_{0}\), y el otro extremo (C) se aplica una 
+%presión adicional mediante el émbolo con masa m, se cumple:
+%\begin{equation}
+%    P_C = P_0 + \rho g y
+%\end{equation}
+
+%\begin{itemize}
+%    \item \(\rho:\) densidad del fluido.
+%    \item \(g:\) aceleración de la gravedad.
+%    \item \(\Delta y\) diferencia de alturas del fluido. 
+%\end{itemize}
+
+
+%\subsection{Fundamento teórico del sistema}
+%El sistema se compone de un tubo metálico con un émbolo que ejerce presión sobre un fluido conectado al tubo en 'U'.
+%Al agregar masa sobre el émbolo, lo cual ejerce una presión sobre el fluido igual a su \textbf{peso entre entre el area del pistón:}
+
+%\begin{equation}
+%    P_B = P_0 + \frac{W}{A} = P_0 + \frac{mg}{A}
+%\end{equation}
+%En equilibrio :
+%\[P_B = P_C\]
+
+%Por tanto:
+%\[P_0 + \frac{mg}{A} = P_0 + \rho g y\]
+%Eliminando \(P_0 \) de ambos lados:
+%\[\frac{mg}{A} = \rho g y\]
+%Siplificando la gravedad g:
+%\begin{equation}
+%    y = \frac{m}{A\rho}
+%\end{equation}
+
+
+%\subsection{Deducción del modelo teórico lineal}
+%La ecuación anterior muestra una relación lineal directa entre la masa aplicada y el desplazamiento del fluido:
+%\[y = \frac{1}{A\rho}m\]
+%Comparándola con la forma general de una recta
+%\[y = pm + b\]
+%\[p = \frac{1}{A\rho}, b \approx 0\]
+%\begin{itemize}
+%    \item \(p\) es la pendiente de la linea que relaciona la altura \(y\) con la masa \(m\),
+ %   \item \(b\) representa la ordenada al origen (idealmente cero, pero experimentalmente puede diferir con errores del sistem o la altura inicial).
+%\end{itemize}
+
+%\subsection{Cálculo del área del émbolo}
+%El área del émbolo se obtiene a apartir del diámetro medido con el vernier:
+%\begin{equation}
+%    A = \frac{\pi d^{2}}{4}
+%\end{equation}
+%Con \[d = 2.55 cm , m = 0.0255\]
+%\[A = \frac{\pi (0.2555)^{2}}{4}= 5.106 x 10^{-4}m^{2}\]
+%Este valor se usa para determinar la pendiente teórica y la densidad del fluido.
+
+%\subsection{Ecuaciones de mínimos cuadrados y desviaciones}
+%Para determinar la pendiente experimental (p) y la ordenada al origen (b) a partir de los datos experimentales, se emplea el método
+%mínimos cuadrados, cuyas fórmulas son:
+
+%\begin{equation}
+%p = \frac{N\sum m_iy_i - \sum m_i \sum y_i}{N\sum m_i^2 - (\sum m_i)^2}
+%\end{equation}
+
+%\begin{equation}
+%b = \frac{\sum i_i - m_p \sum x_i}{N}
+%\end{equation}
